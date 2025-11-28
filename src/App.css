@@ -1,0 +1,570 @@
+@font-face {
+        font-family: 'lama';
+        src: url('fonts/LamaSans-BoldExpanded.otf');
+    }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    overflow-x: hidden;
+    background-color: black;
+}
+/*Header*/
+.navbar{
+    display: flex;
+    justify-content:space-between;
+    justify-items: center;
+}
+.nav-menu{
+    display: flex ;
+}
+.nav-menu li {
+    position:relative;
+}
+.nav-menu li a{
+    display: block;
+    padding: 35px 20px;
+    color: white;
+    text-decoration: none;
+    font-family: "lama";
+}
+.icons{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    width: 200px;
+    height: 60px;
+    padding: 35px 20px;
+    margin: 1%;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding:20px;
+    padding: left 50px; ;
+}
+/*Header end */
+/*Hero section*/
+
+.hero-section{
+    background-color: black;
+    display:flex;
+    padding: 60px 60px;
+    position: relative;
+}
+.hero-text h3{
+    width: 690;
+    height: 24;
+    opacity: 1;
+    font-family: Hanalei Fill;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: white;
+}
+
+.hero-text h1{
+font-family: "lama";
+font-weight: 700;
+font-size: 47px;
+line-height: 160%;
+letter-spacing: 0%;
+color: white;
+margin-top: 40px;
+}
+.hero-text{
+    color:white;
+}
+.hero-text p {
+font-family: "Plus Jakarta Sans", sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+line-height: 180%;
+letter-spacing: 0%;
+margin-top: 40px;
+color: white;
+}
+.hero-content{
+    width: 100%;
+    flex: 1 1 55%;
+    padding-top: 50px;
+}
+
+.hero-img{
+    flex: 1 1 45%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 0px;
+}
+
+.hero-img img {
+    max-width: 100%;;
+    z-index: 100;
+    object-fit: contain
+}
+.hero-button .Shopnow{
+    background-color:#9DC94F;
+    width: 226.79910278320312px;
+    height: 55.19977569580078px;
+    padding-top: 13.1px;
+    padding-right: 52.4px;
+    padding-bottom: 13.1px;
+    padding-left: 52.4px;
+    gap: 13.1px;
+    opacity: 1;
+    color: white;
+    font-family: "lama";
+    border:1px;
+    font-size: large;
+}
+.hero-button .Contact{
+    width: 206.49945068359375px ;
+    height: 55.19977569580078px;
+    gap: 13.1px;
+    opacity: 1;
+    padding: 13.1px;
+    background-color : black ;
+    color: #9DC94F;
+    font-family:"lama";
+    display: flex;
+    align-items: center;
+    border: 0;
+    font-size: large;
+}
+.hero-button {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top:40px;
+}
+.hero-section:before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 10%;
+    width: 40%;
+    height: 85%;
+    background-image: url(img/Background-Vector.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right;
+}
+.bar{
+    position: absolute;
+    width: 100%;
+    top: -126px ;
+}
+.container-bar{
+    position: relative;
+}
+.bar2{
+    position: absolute;
+    width: 100%;
+    top:-181px ;
+}
+.container-bar2{
+    position: relative;
+}
+/* SECTION2 */
+.section2 {
+    background-color: #9DC94F;
+    padding: 80px 0;
+    text-align: center;
+    overflow: hidden;
+}
+.img-monster {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.img-monster img {
+    width: 1100px;
+    max-width: 100%;
+    height: auto;
+}
+.counter-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px solid #2d2d2d;
+    font-size: 30px;
+    font-weight: bold;
+    background-color: black;
+    color: #9DC94F;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.counter-btn:hover {
+    color: black;
+    background-color:  #9DC94F;
+}
+
+.counter-display {
+    width: 170px;
+    padding: 10px 30px;
+    background-color: #DB7A1A;
+    border: 3px solid #2d2d2d;
+    border-radius: 8px;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.counter-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin: 40px auto;
+}
+
+.text h2 {
+    font-family: "lama";
+    font-weight: 700;
+    font-size: 39px;
+    line-height: 140%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.text p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 180%;
+    max-width: 900px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+/*Section 2 end*/
+
+/*SECTION 3*/
+.sect3-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 166px;;
+    padding: 120px 10px;
+}
+.sect3-img {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+.sect3-img img{
+    width:  430px;
+    height: auto;
+    max-width: 100%;
+}
+.sect3-text{
+    max-width: 520px;
+}
+.sect3-text h3{
+    font-family: "Hanalei Fill", cursive;
+    font-size: 20px;
+    color:#DB8027;
+    margin-bottom: 20px;
+}
+.sect3-text h1 {
+    font-family:"lama";
+    font-weight: 700;
+    font-style: Bold Expanded;
+    font-size: 40px;
+    line-height: 160%;
+    text-align: left;
+    letter-spacing: 0%;
+    color: #ffffff;
+}
+#pricetag {
+    font-family: "lama";
+    font-weight: 700;
+    font-size: 48px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+.sect3-title{
+    font-family:"lama";
+    font-size: 40px;
+    line-height: 140%;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+}
+.sect3-text p{
+    font-family:  "Plus Jakarta Sans", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 170%;
+    text-align: left;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+}
+.sect3 button{
+    height: 50px;
+    width: 200px;
+    font-family:  "Plus Jakarta Sans", sans-serif;
+    border: none;
+    color: black;
+    background-color: #9DC94F;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    font-style:expanded;
+}
+.sect3 button:hover {
+    background-color:#FFFFFF;
+    color: #9DC94F;
+    list-style: none;
+}
+.banner-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 20px 0;
+}
+
+.banner-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 18s linear infinite;
+}
+
+.banner-track img {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+/*  Section 4 */
+.sect4 {
+    width: 100%;
+    padding: 120px 0;
+    color: white;
+    background-image: url("img/Frame\ 3.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.sect4-content {
+    max-width: 1500px;
+    margin: auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.sect4-text h1 {
+    font-family: "lama";
+    font-weight: 900;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.sect4-text p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 22px;
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.6;
+    margin-bottom: 60px;
+}
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.product-card {
+    width: 100%;
+    max-width: 310px;
+    border: 2px solid #2a2f25;
+    padding: 25px;
+    background-color: rgba(0, 0, 0, 0.766);
+    transition: all 0.4s ease;
+}
+.product-card:hover{
+    border-color: #9DC94F;
+}
+.product-card img {
+    height: 220px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 20px auto;
+    transition: 0.4s ease;
+}
+
+.product-card:hover img {
+    filter: drop-shadow(0 0 18px #A9CC5F);
+    transform: scale(1.05);
+}
+h4 {
+    font-family: "lama";
+    font-weight: 700;
+    font-size: 18px;
+    font-size: 18.35px;
+    line-height: 160%;
+    margin-bottom: 10px;
+
+}
+.product-card p {
+    font-family: "Plus Jakarta Sans";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 12.84px;
+    line-height: 180%;
+    letter-spacing: 0%;
+    text-align: center;
+    padding: 3px 0px;
+}
+
+#Green {
+    color: #9DC94F;
+    text-align: center;
+}
+#Blue {
+    color: #0096b9;
+    text-align: center
+}
+#Red {
+    color: #FE2B2B;
+    text-align: center
+}
+#Orange {
+    color: #FE8734;
+    text-align: center
+}
+
+.product-btn {
+    font-family: "lama";
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    background-color: #A9CC5F;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.product-btn:hover {
+    background-color:#FFFFFF;
+    color: #9DC94F;
+    list-style: none;
+}
+
+/* footer */
+footer{
+    padding:20px 60px;
+    color:white;
+    font-family: "lama";
+}
+.footer-top{
+    background-color:black ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+    border-bottom: 0.5px solid rgba(255, 255, 255, 0.63);
+}
+.links ul{
+    display: flex;
+    gap:40px;
+}
+.links ul li{
+    list-style:none
+
+}
+.links ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18;
+    font-weight: 700;
+    }
+
+    hr{
+        margin-top:30px;
+        font-size:5;
+        height: 1px;
+    }
+    .footer-container {
+        display: flex;
+        justify-content:space-between;
+        margin-top: 40px;
+    }
+    .footer-bottom{
+    display: flex;
+    align-items: center;
+    width:100% ;
+    }
+.imag2{
+    margin-left:auto;
+    display: flex;
+    gap: 20px;
+    }
+
+.imag2 img {
+    width: 22px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+
+    .hero-text h3 {
+        font-size: 16px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+        margin-top: 25px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        line-height: 170%;
+        margin-top: 20px;
+    }
+
+    .hero-button {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-button .Shopnow,
+    .hero-button .Contact {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        padding: 14px 0;
+        font-size: 18px;
+    }
+
+    .hero-img img {
+        max-width: 80%;
+    }
+}
